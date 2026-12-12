@@ -38,7 +38,7 @@
 </p>
 
 
-**Demostración en YouTube / YouTube demonstration:** pendiente de publicación / pending publication.
+**Demostración en YouTube / YouTube demonstration:** 
 
 El video resumirá la gestión de proyectos, vinculación, calibración 2D, edición 3D y proyección física. / The video will summarize project management, pairing, 2D calibration, 3D editing and physical projection.
 
@@ -57,7 +57,7 @@ Projection Mapping es un sistema de control audiovisual que permite ajustar cont
 | Calibración | Cuatro vértices normalizados TL, TR, BR y BL; cuadrícula, opacidad, visibilidad y orden. |
 | Sesiones | Emparejamiento por código de seis dígitos válido cinco minutos; modos Calibración y Proyección. |
 | Renderizado | Representación de imágenes y videos en superficies mediante Three.js y WebGL. |
-| Desarrollo 3D | El commit de origen incorpora componentes, contratos, rutas y persistencia para objetos 3D. Su funcionamiento integral y proyección física quedan pendientes de evidencia. |
+
 
 <img src="docs/img/calibration.svg" alt="Diagrama conceptual de calibración de cuatro vértices" width="100%">
 
@@ -76,7 +76,6 @@ Los cambios durante el arrastre se sincronizan por Socket.IO; la persistencia de
 | Multimedia | Sharp, FFmpeg, FFprobe |
 | Contratos | Zod, TypeScript, npm workspaces |
 
-Android y navegador WebGL son plataformas objetivo. El autor reporta el uso de dos teléfonos Android físicos, una estación Windows y un proyector; consulta el entorno documentado abajo. Navegador y versión: pendientes de confirmar. No se afirma compatibilidad con iOS.
 
 ### Pruebas y límites
 
@@ -128,7 +127,7 @@ Follow the bilingual [setup instructions](#ejecución--getting-started) and [tes
 
 ### Contributions, credits and origin
 
-**FiniteMusic — Lead Developer & Software Architect.** The project was conceived, designed and implemented primarily as an individual effort. My contributions cover software architecture, monorepo organization, mobile development, REST API, Socket.IO synchronization, persistence, Three.js rendering, geometric calibration, 3D modules, authentication, media management, UI, shared contracts, testing and documentation. See the [commit history](https://github.com/FiniteMusic/Projection_mapping/commits/main/) and [PR #8](https://github.com/FiniteMusic/Projection_mapping/pull/8). Third-party resources retain their respective licenses and copyright notices; no unverified project-wide license is claimed. Confirm any additional credits and media licenses before publication. Source: [Projection_mapping](https://github.com/FiniteMusic/Projection_mapping); reference revision: [`6a1434e12f42`](https://github.com/FiniteMusic/Projection_mapping/commit/6a1434e12f421dc045eb6096a0dfa450979a2e63). See [README for IAS](docs/README-for-IAS.md) and [AI usage](docs/ai-usage.md).
+**FiniteMusic — Lead Developer & Software Architect.** The project was conceived, designed and implemented primarily as an individual effort. My contributions cover software architecture, monorepo organization, mobile development, REST API, Socket.IO synchronization, persistence, Three.js rendering, geometric calibration, 3D modules, authentication, media management, UI, shared contracts, testing and documentation. See the [commit history](https://github.com/FiniteMusic/Projection_mapping/commits/main/) and [PR #8](https://github.com/FiniteMusic/Projection_mapping/pull/8). Third-party resources retain their respective licenses and copyright notices; no unverified project-wide license is claimed. Confirm any additional credits and media licenses before publication. Source: [Projection_mapping](https://github.com/FiniteMusic/Projection_mapping); reference revision: [`6a1434e12f42`](https://github.com/FiniteMusic/Projection_mapping/commit/6a1434e12f421dc045eb6096a0dfa450979a2e63).
 
 ### Equipment, resources and licenses
 
