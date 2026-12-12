@@ -9,9 +9,10 @@
 | :--- | :--- | :--- |
 | **FiniteMusic** | Actividad 6 / Activity 6 | Prototipo / Prototype · 0.1.0 |
 
+
 ## Project Showcase
 
-## 🎬 Demostración del sistema
+<h3 align="center">Transform spaces. Control the projection.</h3>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=QZeKMBgnmdM">
@@ -24,23 +25,36 @@
 </p>
 
 <p align="center">
-  <strong>Projection Mapping</strong><br>
-  Transforma espacios. Controla la proyección.
-</p>
-
-<p align="center">
   <a href="https://www.youtube.com/watch?v=QZeKMBgnmdM">
     <img
-      src="https://img.shields.io/badge/Ver_demostración-FF0000?style=for-the-badge&logo=youtube&logoColor=white"
-      alt="Ver demostración en YouTube"
+      src="https://img.shields.io/badge/WATCH_OFFICIAL_DEMONSTRATION-FF0000?style=for-the-badge&logo=youtube&logoColor=white"
+      alt="Watch the official demonstration on YouTube"
     />
   </a>
 </p>
 
+### Demostración del sistema
 
-**Demostración en YouTube / YouTube demonstration:** 
+El video presenta **Projection Mapping** en funcionamiento,
+mostrando la integración entre la aplicación móvil, el
+reproductor web y las superficies físicas de proyección.
 
-El video resumirá la gestión de proyectos, vinculación, calibración 2D, edición 3D y proyección física. / The video will summarize project management, pairing, 2D calibration, 3D editing and physical projection.
+La demostración comprende la administración de proyectos
+audiovisuales, la gestión de recursos multimedia, la
+vinculación de dispositivos, la calibración geométrica
+y el control de la proyección en tiempo real.
+
+### System demonstration
+
+The video showcases **Projection Mapping** in action,
+highlighting the integration between the mobile application,
+the web player, and physical projection surfaces.
+
+The demonstration covers audiovisual project management,
+multimedia resource management, device pairing, geometric
+calibration, and real-time projection control.
+
+---
 
 ## Español
 
@@ -77,15 +91,55 @@ Los cambios durante el arrastre se sincronizan por Socket.IO; la persistencia de
 | Contratos | Zod, TypeScript, npm workspaces |
 
 
+
 ### Pruebas y límites
 
-Consulta los [comandos de verificación](#pruebas--testing) y la [matriz de evidencias](#evidencias--evidence). El README de origen documenta imágenes JPG/JPEG, PNG y WebP hasta 20 MiB; video MP4 H.264 hasta 100 MiB, 600 segundos y dimensión máxima de 8192 px por eje. La instalación desde cero requiere revisar la consistencia del esquema SQL con los repositorios actuales. El soporte 3D integral, reproducción progresiva, formatos ampliados, recuperación de sesiones y pruebas de rendimiento requieren validación adicional. Los gráficos de esta ficha son diagramas explicativos, no capturas de ejecución.
+El sistema fue evaluado mediante pruebas automatizadas
+y funcionales en dispositivos físicos.
+
+Consulta los [resultados de las pruebas](#pruebas--testing)
+y las [evidencias de funcionamiento](#evidencias--evidence).
+
+| Recurso | Formatos admitidos | Tamaño máximo |
+| :--- | :--- | :---: |
+| Imágenes | JPG, JPEG, PNG, WebP | 20 MiB |
+| Videos | MP4 (H.264) | 100 MiB |
+
+La duración máxima admitida para los videos es de
+600 segundos y la dimensión máxima es de 8192 píxeles
+por eje.
+
+El funcionamiento del sistema requiere una conexión
+de red entre el controlador móvil y el servidor.
+
+El rendimiento de la proyección depende de las
+características del hardware, la resolución multimedia
+y las condiciones de conectividad.
+
+
 
 ### Aportación y créditos
 
-**FiniteMusic — Lead Developer & Software Architect.** El proyecto fue concebido, diseñado e implementado principalmente de manera individual. Mi contribución abarca la arquitectura y el monorepositorio, la aplicación móvil, API REST, comunicación Socket.IO, persistencia, renderizado Three.js, calibración geométrica, módulos 3D, autenticación, administración multimedia, interfaces, contratos compartidos, pruebas y documentación técnica.
+**FiniteMusic — Lead Developer & Software Architect.**
 
-Evidencia verificable: [historial de commits](https://github.com/FiniteMusic/Projection_mapping/commits/main/) · [PR #8](https://github.com/FiniteMusic/Projection_mapping/pull/8) · [pull requests](https://github.com/FiniteMusic/Projection_mapping/pulls?q=is%3Apr).
+El proyecto fue concebido, diseñado y desarrollado
+principalmente de manera individual.
+
+Mi contribución comprende la arquitectura de software,
+la organización del monorepositorio, el desarrollo
+de la aplicación móvil, la implementación de la API REST,
+la comunicación en tiempo real mediante Socket.IO,
+la persistencia de datos, el renderizado gráfico con
+Three.js y WebGL, la calibración geométrica, la
+autenticación, la administración multimedia, el diseño
+de interfaces, las pruebas y la documentación técnica.
+
+**Evidencia verificable:**
+
+- [Historial de commits](https://github.com/FiniteMusic/Projection_mapping/commits/main/)
+- [Pull requests del proyecto](https://github.com/FiniteMusic/Projection_mapping/pulls?q=is%3Apr)
+- [Pull Request de entrega #11](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/11)
+
 
 ### Equipo, recursos y licencias
 
@@ -100,9 +154,20 @@ Evidencia verificable: [historial de commits](https://github.com/FiniteMusic/Pro
 
 Recursos: React Native, Expo, Three.js, WebGL, Node.js, Express, Socket.IO, MariaDB, Sharp, FFmpeg, FFprobe, TypeScript, Zod, Git, GitHub y Vitest. Las dependencias y recursos de terceros conservan sus avisos y licencias respectivos. No se declara una licencia global del proyecto que no esté verificada. Confirmar créditos adicionales y licencias de recursos multimedia antes de publicar.
 
+
 ### Entorno de desarrollo
 
-Consulta la [tabla de versiones verificadas](#entorno--environment) y la evidencia 11. Las versiones de sistemas operativos fueron proporcionadas por el autor; los resultados de ejecución de cada recorrido se documentan por separado.
+Consulta la [tabla de versiones verificadas](#entorno--environment)
+y la [evidencia 09](#09--development-environment).
+
+El sistema fue desarrollado y evaluado utilizando
+dispositivos Android físicos, una estación de trabajo
+Windows y un proyector multimedia.
+
+Las versiones del entorno de desarrollo fueron
+documentadas mediante PowerShell y el árbol de
+dependencias del monorepositorio.
+
 
 ### Origen y documentación
 
@@ -113,21 +178,77 @@ Repositorio original: [https://github.com/FiniteMusic/Projection_mapping](https:
 
 ## English
 
+
 ### Purpose and scope
 
-Projection Mapping is a multimedia projection system designed to calibrate projection surfaces and remotely control their output from a mobile device. Its architecture combines a mobile controller, a backend API and a browser-based player. The documented prototype supports project management, media libraries, four-vertex surfaces, calibration and projection modes, and real-time session synchronization. The source revision also contains 3D object modules; end-to-end 3D projection is not claimed as verified.
+Projection Mapping is a multimedia projection system
+designed to calibrate projection surfaces and remotely
+control their output from a mobile device.
+
+Its distributed architecture combines a mobile
+controller, a backend API, a database and a
+browser-based multimedia player.
+
+The submitted version supports project management,
+media libraries, four-vertex geometric calibration,
+device pairing, projection modes and real-time
+synchronization.
+
+The system enables audiovisual content to be adapted
+to physical surfaces while providing remote control
+through an Android application.
+
 
 ### Stack and tested platforms
 
 The mobile controller uses React Native, Expo and TypeScript. Express and Socket.IO provide API and real-time communication; Three.js and Vite provide WebGL rendering. MariaDB/MySQL stores metadata, while media files are stored on the server. Shared contracts use TypeScript and Zod. Android and WebGL browsers are target platforms. The author reports two physical Android devices, a Windows workstation and a multimedia projector. Browser and version remain to be confirmed. See the hardware and runtime profiles below; iOS compatibility is not claimed.
 
+
 ### Build, run and test
 
-Follow the bilingual [setup instructions](#ejecución--getting-started) and [testing commands](#pruebas--testing). The database schema requires review before a clean installation. Actual execution outcomes and screenshots must be added to the evidence section. Supported media and limits are documented in the Spanish section; full 3D operation, progressive playback and broader compatibility remain subject to validation.
+Follow the bilingual [setup instructions](#ejecución--getting-started)
+and [testing results](#pruebas--testing).
+
+The system was evaluated through automated testing
+and functional validation using physical Android
+devices and multimedia projection hardware.
+
+An internal Android APK was generated through EAS Build
+to simplify standalone application testing.
+
+Supported media formats and technical limitations
+are documented in the Spanish section.
+
+
 
 ### Contributions, credits and origin
 
-**FiniteMusic — Lead Developer & Software Architect.** The project was conceived, designed and implemented primarily as an individual effort. My contributions cover software architecture, monorepo organization, mobile development, REST API, Socket.IO synchronization, persistence, Three.js rendering, geometric calibration, 3D modules, authentication, media management, UI, shared contracts, testing and documentation. See the [commit history](https://github.com/FiniteMusic/Projection_mapping/commits/main/) and [PR #8](https://github.com/FiniteMusic/Projection_mapping/pull/8). Third-party resources retain their respective licenses and copyright notices; no unverified project-wide license is claimed. Confirm any additional credits and media licenses before publication. Source: [Projection_mapping](https://github.com/FiniteMusic/Projection_mapping); reference revision: [`6a1434e12f42`](https://github.com/FiniteMusic/Projection_mapping/commit/6a1434e12f421dc045eb6096a0dfa450979a2e63).
+**FiniteMusic — Lead Developer & Software Architect.**
+
+The project was conceived, designed and developed
+primarily as an individual effort.
+
+My contributions include software architecture,
+monorepo organization, mobile application development,
+REST API implementation, real-time communication
+through Socket.IO, data persistence, graphics rendering
+with Three.js and WebGL, geometric calibration,
+authentication, multimedia management, user interface
+design, software testing and technical documentation.
+
+**Verifiable contributions:**
+
+- [Commit history](https://github.com/FiniteMusic/Projection_mapping/commits/main/)
+- [Project pull requests](https://github.com/FiniteMusic/Projection_mapping/pulls?q=is%3Apr)
+- [Academic submission — PR #11](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/11)
+
+Third-party libraries, frameworks and multimedia
+resources retain their respective licenses and
+copyright notices.
+
+**Source repository:**
+[FiniteMusic/Projection_mapping](https://github.com/FiniteMusic/Projection_mapping)
+
 
 ### Equipment, resources and licenses
 
@@ -223,7 +344,18 @@ Open the Vite URL, follow Expo instructions and check `http://localhost:3000/api
 
 Crea un proyecto, carga medios, define superficies, empareja el player con el código temporal, ajusta los vértices, guarda y cambia a modo Proyección. / Create a project, upload media, define surfaces, pair the player, adjust vertices, save and switch to Projection mode.
 
+
 ## Pruebas / Testing
+
+El sistema fue evaluado mediante pruebas automatizadas,
+validaciones estáticas de código y pruebas funcionales
+en dispositivos físicos.
+
+The system was evaluated through automated testing,
+static code validation and functional testing on
+physical devices.
+
+### Pruebas automatizadas / Automated testing
 
 ```bash
 npm run typecheck
@@ -232,28 +364,95 @@ npm run test:mobile
 npm run verify
 ```
 
-Los comandos existen en el manifiesto de origen; no se ejecutaron como parte de la generación de esta ficha. / These scripts exist in the source manifest; they were not run while preparing this documentation.
+Las evidencias de ejecución se encuentran disponibles
+en el apartado de pruebas de software.
 
-| Test | Expected result | Actual result |
-| :--- | :--- | :--- |
-| Backend health | HTTP response | Pending |
-| Shared contracts | Tests pass | Pending evidence |
-| Mobile tests | Tests pass | Pending evidence |
-| Pairing | Valid code links player | Pending evidence |
-| Calibration | Vertex updates reflected in player | Pending evidence |
-| Projection | Assigned media appears | Pending evidence |
-| 3D object synchronization | Object changes reflected in player | Pending evidence |
+Execution evidence is available in the software
+testing section.
 
-CI: [PENDIENTE / TO COMPLETE: enlace a checks si existen; no se acredita CI sin evidencia].
+### Validación funcional / Functional validation
+
+| Funcionalidad / Feature | Criterio de validación / Validation criteria | Resultado / Result |
+| :--- | :--- | :---: |
+| Authentication | User registration and authentication | ✅ Passed |
+| Project management | Project creation and administration | ✅ Passed |
+| Media library | Image and video management | ✅ Passed |
+| Session pairing | Mobile and web player connection | ✅ Passed |
+| 2D calibration | Interactive geometric vertex adjustment | ✅ Passed |
+| Real-time synchronization | Communication through Socket.IO | ✅ Passed |
+| Multimedia rendering | Image and video rendering through WebGL | ✅ Passed |
+| Physical projection | Multimedia projection using HY300GT | ✅ Passed |
+
+### Entorno de pruebas / Testing environment
+
+| Component | Environment |
+| :--- | :--- |
+| Mobile device 01 | Samsung Galaxy A35 5G |
+| Mobile device 02 | Samsung Galaxy S23 |
+| Mobile OS | Android 17 · One UI 9 |
+| Workstation | Lenovo LOQ |
+| Desktop OS | Windows 11 Home Single Language 26H2 |
+| Projection hardware | HY300GT |
+| Mobile distribution | Expo Go / EAS Build — Internal APK |
+
+### Evidencia de validación / Validation evidence
+
+<p align="center">
+  <img src="docs/img/8.1-tests.png"
+       width="100%" alt="Software testing results">
+</p>
+
+<p align="center">
+  <img src="docs/img/8.2-tests.png"
+       width="100%" alt="Automated verification results">
+</p>
+
+<p align="center">
+  <sub>Software testing and verification evidence.</sub>
+</p>
+
+### Distribución interna / Internal distribution
+
+Se generó una compilación APK mediante EAS Build
+para facilitar las pruebas de la aplicación móvil
+sin depender de Expo Go ni del servidor Metro.
+
+An Android APK was generated through EAS Build
+to facilitate standalone mobile application testing
+without requiring Expo Go or the Metro development server.
+
+La compilación corresponde exclusivamente a una versión
+interna de pruebas y no a una distribución comercial.
+
+This build is intended exclusively for internal testing
+and does not represent a commercial release.
+
+---
+
 
 ## Evidencias / Evidence
 
+
 ### 01 · Authentication
 
-<img src="docs/img/1.1-authentication.png" alt="Authentication" width="400">
-<img src="docs/img/1.2-authentication.png" alt="Authentication" width="400">
+<p align="center">
+  <img src="docs/img/1.1-authentication.png"
+       alt="User authentication" width="300">
+  <img src="docs/img/1.2-authentication.png"
+       alt="User registration" width="300">
+</p>
 
-**Inicio de sesión sin credenciales visibles / Sign-in without visible credentials.** Archivos / Files: `docs/img/01-authentication.png` & `docs/img/01-authentication.png`.
+**Autenticación de usuarios / User authentication.**
+
+Interfaces de acceso y registro de usuarios para
+la administración de proyectos audiovisuales.
+
+Sign-in and registration interfaces for audiovisual
+project management.
+
+**Archivos / Files:** `docs/img/1.1-authentication.png` ·
+`docs/img/1.2-authentication.png`.
+
 
 ### 02 · Project management
 
@@ -298,13 +497,23 @@ CI: [PENDIENTE / TO COMPLETE: enlace a checks si existen; no se acredita CI sin 
 
 **Fotografía de proyección real con HY300GT / Actual projection photograph with HY300GT.** Archivo / File: `docs/img/07-physical-projection.png`. 
 
+
 ### 08 · Software tests
 
-<img src="docs/img/8.1-tests.png" alt="Software tests" width="900">
-<img src="docs/img/8.2-tests.png" alt="Software tests" width="900">
+Las evidencias de las pruebas automatizadas y
+validaciones del sistema se encuentran disponibles
+en el apartado:
 
+**[Consultar resultados de pruebas](#evidencia-de-validación--validation-evidence)**
 
-**Salida completa de pruebas con resultados / Complete test output with results.** Archivos / Files: `docs/img/8.1-tests.png` & `docs/img/8.2-tests.png`.
+Automated testing and system verification results
+are available in the following section:
+
+**[View software testing results](#evidencia-de-validación--validation-evidence)**
+
+**Archivos / Files:** `docs/img/8.1-tests.png` ·
+`docs/img/8.2-tests.png`.
+
 
 ### 09 · Development environment
 
